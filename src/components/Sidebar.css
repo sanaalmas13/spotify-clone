@@ -1,0 +1,39 @@
+.sidebar{
+    background-color: #0e0d0dcb;
+     height: calc(100vh - 90px);  
+      
+}
+
+.sidebar-card{
+    background-color: #1f1f1f;
+}
+.f-links{
+    cursor: pointer;
+}
+
+.header{
+    position:relative;
+    height:50px;
+}
+.popup{
+    position:absolute;
+    top:45px;
+    
+    left:380px;
+    width:400px;
+    background:#282828;
+    color:white;
+    padding:15px;
+    border-radius:10px;
+    z-index:999;
+    padding: 5px;
+}
+
+
+
+
+.popup-item:hover{
+    background:#1f1f1f;
+}
+
+

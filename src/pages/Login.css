@@ -1,0 +1,155 @@
+.login-page{
+    background-color: var(--bg-color);
+    min-height:100vh;
+}
+
+.logo{
+    width:80px;
+    height:auto;
+    margin-top:10px;
+}
+
+.login-box h1{
+    font-size:50px;
+    font-weight:800;
+    margin-top:10px;
+    color:#f7f7f7;
+}
+
+.input-box{
+    display:flex;
+    flex-direction:column;
+    text-align:left;
+    color:#f7f7f7;
+    gap:8px;
+}
+
+.input-box input{
+    background:#121212;
+    border:1px solid #777;
+    color:white;
+    height:60px;
+    border-radius:5px;
+    padding:0 15px;
+}
+
+
+.btn-1{
+    width:100%;
+    height:80px;
+    margin-top:10px;
+    font-size:26px ;
+    font-weight:800 ;
+}
+
+
+.login-box p{
+    color:#f7f7f7;
+    margin:10px;
+    font-size:22px;
+}
+
+
+.btn-2{
+    height:80px;
+    width:100%;
+    background-color:#000 ;
+    color:#f7f7f7 ;
+    font-size:22px;
+    font-weight:700 ;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:15px;
+}
+
+
+.btn-2 img{
+    width:25px;
+    height:25px;
+    object-fit:contain;
+}
+
+
+.signup-btn{
+    color:white;
+    font-weight:bold;
+    text-decoration:none;
+    font-size:22px;
+}
+
+
+.btn-2:hover{
+    background-color:transparent;
+    transform:translateX(10px);
+    transition:all 0.3s ease;
+}
+
+
+.signup-link{
+    margin-top:80px;
+}
+
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .login-box{
+        width:75% ;
+        padding:30px; 
+    }
+
+    .login-box h1{
+        font-size:40px;
+    }
+
+    .btn-1,
+    .btn-2{
+        height:65px;
+        font-size:20px;
+    }
+
+}
+
+
+@media(max-width:480px){
+
+    .login-box{
+        width:100% ;
+        padding:20px; 
+    }
+
+    .logo{
+        width:60px;
+    }
+
+    .login-box h1{
+        font-size:32px;
+    }
+
+    .input-box input{
+        height:50px;
+    }
+
+    .btn-1,
+    .btn-2{
+        height:55px;
+        font-size:18px;
+    }
+
+    .btn-2 img{
+        width:20px;
+        height:0px;
+    }
+
+    .signup-link{
+        margin-top:40px;
+    }
+
+    .signup-btn{
+        font-size:18px;
+    }
+
+}

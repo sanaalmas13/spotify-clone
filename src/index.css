@@ -1,0 +1,20 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
+}
+
+:root{
+  --bg-color: #121212;
+  --card-color: #181818;
+  --green: #1DB954;
+  --text-color: #ffffffa6;
+  --font-family:  Helvetica, sans-serif;
+}
+
+body{
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: var(--font-family);
+  
+}

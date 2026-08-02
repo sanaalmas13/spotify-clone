@@ -1,0 +1,78 @@
+.spotify-card {
+    background-color: transparent;
+    height: 300px;
+    border-radius: 8px;
+    padding: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.spotify-card img {
+    width: 100%;
+    }
+
+.spotify-card .card-body {
+    background: transparent;
+    padding: 10px;
+    margin-top: 10px;
+   cursor: pointer;
+}    
+.card-body p{
+    margin-top: 10px;
+     
+}
+ .card-body  p:hover{
+    text-decoration: underline;
+}
+
+.card-body  h6:hover{
+    text-decoration: underline;
+}
+
+
+
+.spotify-card:hover {
+    background: #282828;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+.play-btn {
+   
+    position: absolute;
+    right: 20px;
+    bottom: 100px;
+    width: 48px;
+    height: 48px;
+    background: #1db954;
+    color: #f7f7f7;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.3s ease;
+}
+
+.spotify-card:hover .play-btn {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.card-img-top{
+    width: 100%;
+    height:180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.spotify-card .artist-img{
+    border-radius: 50%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    width: 180px;
+    height:180px;
+    display:block;
+    margin:auto;
+}

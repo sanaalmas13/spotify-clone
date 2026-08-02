@@ -1,0 +1,144 @@
+.main-content{
+  background-color: #0e0d0dcb;
+  height: calc(100vh - 90px);  
+  padding: 20px;
+  margin-bottom: 10px;
+  overflow: auto;
+  padding-bottom: 420px;
+}
+::-webkit-scrollbar {
+    width: 20px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #535353;
+   
+}
+
+::-webkit-scrollbar-track {
+    background: #121212;
+}
+.section-title {
+    cursor: pointer;
+    display: inline-block;
+}
+
+.section-title:hover {
+    text-decoration: underline;
+}
+.footer-links {
+  color: rgba(211, 211, 211, 0.395);
+  cursor: pointer;
+}
+
+.footer-links p:hover{
+  color:#f7f7f7;
+}
+.spotify-footer {
+   border-top: 1px solid #333;
+   border-bottom: 1px solid #333;
+   margin-top: 100px;
+   padding: 50px;
+}
+.copyright {
+  color: rgba(211, 211, 211, 0.395);
+
+}
+
+.footer-line {
+    height: 1px;
+    background-color: #333;
+    border: none;
+    opacity: 1;
+    margin-top: 50px;
+    
+}
+@media (max-width: 991px) {
+
+    .main-content {
+        padding: 15px;
+        padding-bottom: 250px;
+    }
+
+    .section-title {
+        font-size: 1.6rem;
+        margin-bottom: 25px !important;
+    }
+
+    .spotify-footer {
+        padding: 35px 20px;
+        margin-top: 70px;
+    }
+
+    .footer-links {
+        flex-wrap: wrap;
+        gap: 35px;
+        justify-content: space-between !important;
+    }
+
+    .social-icons {
+        width: 100%;
+        justify-content: center;
+        margin-top: 20px;
+    }
+}
+
+
+/* ========================= */
+/* Mobile (767px and below) */
+/* ========================= */
+
+@media (max-width: 767px) {
+
+    .main-content {
+        padding: 12px;
+        padding-bottom: 180px;
+    }
+
+    .section-title {
+        font-size: 1.3rem;
+        margin: 15px 0 25px !important;
+        text-align: center;
+        display: block;
+    }
+
+    .spotify-footer {
+        padding: 30px 15px;
+        margin-top: 50px;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .footer-links h5 {
+        font-size: 18px;
+    }
+
+    .footer-links p {
+        margin-bottom: 8px;
+        font-size: 15px;
+    }
+
+    .social-icons {
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-top: 10px;
+    }
+
+    .footer-line {
+        margin-top: 30px;
+    }
+
+    .copyright {
+        font-size: 14px;
+        padding: 0 10px;
+    }
+
+    ::-webkit-scrollbar {
+        width: 8px;
+    }
+}

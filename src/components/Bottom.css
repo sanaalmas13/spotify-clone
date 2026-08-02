@@ -1,0 +1,23 @@
+.bottom{
+    
+    height: 90px;
+    position: fixed;
+    bottom: 0;
+    background: linear-gradient(90deg, #af2896, #509bf5);;
+    width: 100%;
+     z-index: 999;
+}
+
+@media (max-width: 768px) {
+    .bottom {
+        height: auto;
+        padding: 15px;
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .bottom .btn {
+        width: 100%;
+    }
+}
