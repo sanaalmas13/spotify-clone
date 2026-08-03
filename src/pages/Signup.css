@@ -1,0 +1,181 @@
+.login-page{
+    background-color: var(--bg-color);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.login-box{
+    width: 420px;
+    max-width: 100%;
+    padding: 40px;
+}
+
+.logo{
+    width: 80px;
+    height: auto;
+    margin-top: 10px;
+}
+
+.login-box h1{
+    font-size: 50px;
+    font-weight: 800;
+    margin: 15px 0 30px;
+    color: #f7f7f7;
+}
+
+.input-box{
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    color: #f7f7f7;
+    gap: 8px;
+}
+
+.input-box input{
+    background: #121212;
+    border: 1px solid #777;
+    color: white;
+    height: 55px;
+    border-radius: 5px;
+    padding: 0 15px;
+    outline: none;
+}
+
+.btn-1{
+    width: 100%;
+    height: 55px;
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.login-box p{
+    color: #f7f7f7;
+    margin: 20px 0;
+    font-size: 18px;
+}
+
+.social-btn{
+    gap: 15px;
+}
+
+.btn-2{
+    width: 100%;
+    height: 55px;
+    background: transparent;
+    border: 1px solid #777; 
+    color: white ;
+    font-size: 17px;
+    font-weight: 700;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    transition: .3s;
+}
+
+.btn-2 img{
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+
+.btn-2:hover{
+    transform: translateY(-2px);
+    border-color: white !important;
+}
+
+.signup-link{
+    margin-top: 35px;
+}
+
+.signup-link p{
+    margin-bottom: 8px;
+}
+
+.signup-btn{
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* ---------- Tablet ---------- */
+
+@media (max-width:768px){
+
+    .login-box{
+        width: 500px;
+        max-width: 100%;
+        padding: 30px;
+    }
+
+    .login-box h1{
+        font-size: 38px;
+    }
+
+    .btn-1,
+    .btn-2{
+        height: 52px;
+        font-size: 16px;
+    }
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width:480px){
+
+    .login-page{
+        padding: 15px;
+    }
+
+    .login-box{
+        width: 100%;
+        padding: 20px;
+    }
+
+    .logo{
+        width: 60px;
+    }
+
+    .login-box h1{
+        font-size: 30px;
+    }
+
+    .input-box label{
+        font-size: 14px;
+    }
+
+    .input-box input{
+        height: 48px;
+        font-size: 15px;
+    }
+
+    .btn-1,
+    .btn-2{
+        height: 48px;
+        font-size: 15px;
+    }
+
+    .btn-2 img{
+        width: 18px;
+        height: 18px;
+    }
+
+    .login-box p{
+        font-size: 16px;
+    }
+
+    .signup-btn{
+        font-size: 16px;
+    }
+
+    .signup-link{
+        margin-top: 25px;
+    }
+}
