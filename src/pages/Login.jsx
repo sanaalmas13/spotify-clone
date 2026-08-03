@@ -9,7 +9,7 @@ function Login(){
     return(
         <div className="container-fluid text-center login-page">
 
-            <div className="login-box w-25 mx-auto p-5">
+            <div className="login-box  mx-auto p-5">
 
                 <img className="logo" src={logo} alt="logo" />
 
