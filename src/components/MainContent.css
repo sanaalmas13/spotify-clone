@@ -1,6 +1,6 @@
 .main-content{
   background-color: #0e0d0dcb;
-  height: calc(100vh - 90px);  
+  height: calc(100vh - 200px);  
   padding: 20px;
   margin-bottom: 10px;
   overflow: auto;

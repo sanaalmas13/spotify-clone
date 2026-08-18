@@ -1,0 +1,246 @@
+.container-fluid {
+    background: black;
+}
+
+.installApp {
+    min-height: calc(100vh - 200px);
+    background: linear-gradient(#5eac96 30%, #f79bd2 100%);
+    margin-top: 22px;
+    border-radius: 5px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.inner-box {
+    background: linear-gradient(#f79bd2 30%, #5eac96 100%);
+    width: 90%;
+    height: 600px;
+    border-radius: 5px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* sirf ins.png */
+.inner-box > img {
+    width: 60%;
+    height: 500px;
+
+    position: absolute;
+    right: -200px;
+    bottom :10px;
+
+    object-fit: cover;
+}
+
+.text-area {
+    position: absolute;
+    left: 40px;
+    padding: 30px;
+    width: 500px; 
+   
+
+    z-index: 2;
+}
+
+/* Spotify Logo + Name */
+.ins-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Spotify Logo */
+.ins-logo img {
+    width: 45px;
+    height: 45px;
+
+    object-fit: contain;
+    margin: 0;
+}
+
+
+.ins-logo h6 {
+    margin: 0;
+    font-size: 32px;
+    font-weight: 800;
+    color: black;
+}
+.detail h3{
+    margin-top: 30px;
+    font-weight: 700;
+    
+}
+.detail p{
+    font-size: 30px;
+    margin-top: 30px;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 1024px) {
+
+    .installApp {
+        min-height: calc(100vh - 180px);
+        margin-top: 18px;
+    }
+
+    .inner-box {
+        width: 94%;
+        height: 550px;
+    }
+
+    .inner-box > img {
+        width: 60%;
+        height: 450px;
+        right: -150px;
+        bottom: 10px;
+    }
+
+    .text-area {
+        left: 20px;
+        padding: 25px;
+        width: 430px;
+    }
+
+    .ins-logo img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .ins-logo h6 {
+        font-size: 28px;
+    }
+
+    .detail h3 {
+        margin-top: 25px;
+        font-size: 28px;
+    }
+
+    .detail p {
+        font-size: 24px;
+        margin-top: 25px;
+    }
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 767px) {
+
+    .installApp {
+        min-height: calc(100vh - 150px);
+        margin-top: 15px;
+        padding: 15px 0;
+    }
+
+    .inner-box {
+        width: 94%;
+        height: 600px;
+    }
+
+    /* Main image */
+    .inner-box > img {
+        width: 75%;
+        height: 350px;
+
+        right: -100px;
+        bottom: 0;
+
+        object-fit: cover;
+    }
+
+    /* Text */
+    .text-area {
+        left: 0;
+        top: 30px;
+
+        transform: none;
+
+        width: 100%;
+        padding: 20px 25px;
+    }
+
+    /* Logo */
+    .ins-logo {
+        gap: 8px;
+    }
+
+    .ins-logo img {
+        width: 35px;
+        height: 35px;
+    }
+
+    .ins-logo h6 {
+        font-size: 24px;
+    }
+
+    /* Heading */
+    .detail h3 {
+        margin-top: 20px;
+        font-size: 26px;
+        line-height: 1.2;
+    }
+
+    /* Paragraph */
+    .detail p {
+        font-size: 18px;
+        line-height: 1.4;
+        margin-top: 15px;
+        max-width: 90%;
+    }
+}
+
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 480px) {
+
+    .installApp {
+        min-height: calc(100vh - 140px);
+    }
+
+    .inner-box {
+        width: 95%;
+        height: 580px;
+    }
+
+    .inner-box > img {
+        width: 85%;
+        height: 300px;
+
+        right: -100px;
+        bottom: 0;
+    }
+
+    .text-area {
+        padding: 18px 20px;
+    }
+
+    .ins-logo img {
+        width: 32px;
+        height: 32px;
+    }
+
+    .ins-logo h6 {
+        font-size: 21px;
+    }
+
+    .detail h3 {
+        font-size: 23px;
+        margin-top: 18px;
+    }
+
+    .detail p {
+        font-size: 16px;
+        margin-top: 12px;
+    }
+}

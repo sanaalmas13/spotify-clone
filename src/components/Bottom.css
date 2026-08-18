@@ -1,11 +1,14 @@
 .bottom{
     
-    height: 90px;
+    height: 70px;
     position: fixed;
     bottom: 0;
     background: linear-gradient(90deg, #af2896, #509bf5);;
     width: 100%;
      z-index: 999;
+}
+.bottom h6{
+    padding-top: 5px;
 }
 
 @media (max-width: 768px) {

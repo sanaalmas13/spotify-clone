@@ -10,7 +10,7 @@ function Sidebar(){
     const [popup, setPopup] = useState(false);
 
     return(
-    <div className="sidebar bg-dart text-light p-3 rounded-3 mt-4 " >
+    <div className="sidebar bg-dark text-light p-3 rounded-3 mt-4 " >
              
     <div className="header d-flex justify-content-between position-relative">
              <h5>Your Library</h5>    
